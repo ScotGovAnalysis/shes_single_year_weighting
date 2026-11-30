@@ -1,0 +1,33 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Include files containing "config" or "calibration_totals"
+*config*
+*calibration_totals*
+ 
+# Except config_example
+!config-example.R
+!**/create_calibration_totals.R
+
+# 'data' folder #
+data/
+output/
+
+# Common text files that may contain data #
+*.[cC][sS][vV]
+*.[tT][xX][tT]
+
+# Excel files #
+*.[xX][lL][sS]*
+
+# SPSS formats #
+*.[sS][aA][vV]
+
+# SAS format #
+*.[sS][aA][sS]7[bB][dD][aA][tT]
+
+# R data files #
+*.[rR][dD][aA][tT][aA]
+*.[rR][dD][sS]
