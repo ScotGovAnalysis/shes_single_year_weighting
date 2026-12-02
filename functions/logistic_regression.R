@@ -841,7 +841,7 @@ shes_logistic_regression <- function(
   # weighting model can be checked without opening the full model output.
   writeLines(
     deparse(final_model$formula),
-    paste0(config$output_folder,
+    paste0(config$output_folder, '/',
            script_name, "_final_logistic_regression_formula", ".txt")
     )
   
@@ -850,7 +850,7 @@ shes_logistic_regression <- function(
   # errors, tests, deviance and AIC.
   capture.output(
     summary(final_model),
-    file = paste0(config$output_folder,
+    file = paste0(config$output_folder, '/',
                   script_name, "_final_logistic_regression_model", ".txt")
     )
   
