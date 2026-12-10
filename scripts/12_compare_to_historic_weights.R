@@ -39,7 +39,7 @@ previous_weights <- shes_load_input_file(config$prev1_wt)
 previous2_weights <- shes_load_input_file(config$prev2_wt)
 
 # Apply the Scottish Government ggplot theme
-sgplot::use_sgplot(quietly = TRUE)
+sgplot::use_sgplot()
 
 ### 2 - Prepare weight distributions ----
 
@@ -263,3 +263,4 @@ message("12_compare_historic_weights.R completed successfully")
 
 # Clear environment
 rm(list = ls())
+
